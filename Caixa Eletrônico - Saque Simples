@@ -1,0 +1,11 @@
+#Caixa Eletrônico - Saque Simples
+saque = float(input("Insira o valor do saque:"))
+conta = 1500
+
+
+if  saque <= 0:
+    print("Valor de saque invalido")
+elif    saque <= conta:
+    print("Saque realizado com sucesso")
+else:
+    print("saldo insuficiente para essa operação")

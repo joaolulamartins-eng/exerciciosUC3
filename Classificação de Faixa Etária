@@ -1,0 +1,14 @@
+#Classificação de Faixa Etária
+idade = int(input("INSIRA SUA IDADE:"))
+if     idade < 0:
+    print("Idade ivalida, insira um valor positivo")
+elif  idade >= 0 and idade <= 12:
+    print("criança")
+elif idade >= 13 and idade <= 17:
+    print("adolescente")
+elif idade >= 18 and idade <= 25:
+    print("adulto jovem")
+elif idade >= 26 and idade <= 59:
+    print("adulto pleno")
+else:
+    print("idoso")
